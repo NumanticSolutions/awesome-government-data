@@ -43,6 +43,9 @@ If you have a suggestion open an issue that includes the proposed URL to include
 * NIH : National Library of Medicine : [NCBI APIs](https://www.ncbi.nlm.nih.gov/home/develop/api/)
   * including [PubMed Central](https://pmc.ncbi.nlm.nih.gov/tools/developers/)
 * Library of Congress : [APIs for LoC.gov](https://www.loc.gov/apis/)
+* [SAM.gov](https://sam.gov) : An official website of the U.S. General Services Administration
+  * Contracting, Federal Assistance, Entity Information & Reporting, Federal Hierarchy and Wage Determination
+  * And an example of [a small, dated public SAM.gov opportunity dataset](https://github.com/kackupa/getcontractalerts-public-data/tree/main/us-federal-snapshots/20261128T212436Z) that may be useful as an inspectable federal procurement example alongside the list's US government data sources.
 * Federal Data Forum
   * [Data Preservation Resources](https://federaldataforum.prb.org/data-preservation-resources) - for data that have been altered, removed, or discontinued
 * [Regulations.gov](https://www.regulations.gov) : Your Voice in Federal Decision Making

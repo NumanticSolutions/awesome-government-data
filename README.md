@@ -36,6 +36,7 @@ If you have a suggestion open an issue that includes the proposed URL to include
   * includes the [Real-Time Flood Impact Map](https://www.usgs.gov/tools/real-time-flood-impact-map)
 * U.S. General Services Administration : [Section 515 - Data Quality Guidelines](https://www.gsa.gov/reference/reports/information-quality-guidelines/data-quality-guidelines)
 * United States Census : [Available APIs](https://www.census.gov/data/developers/data-sets.html)
+  * [North American Industry Classification System](https://www.census.gov/naics/) : for [2022](https://www.census.gov/naics/?58967?yearbck=2022)
 * National Center for Educational Statistics : [Integrated Postsecondary Education Data System (IPEDS)](https://nces.ed.gov/ipeds/)
 * treasury.gov : [FiscalData API](https://fiscaldata.treasury.gov/api-documentation/)
 * U.S. Securities and Exchange Commission : [EDGAR API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces)
